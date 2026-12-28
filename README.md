@@ -2,17 +2,9 @@
 
 <div align="center">
 
-[![Meshery Explorer](https://img.shields.io/badge/Meshery-Playground%20Designer-00B39F?style=for-the-badge&logo=meshery&logoColor=white)](https://playground.meshery.io)
-[![LFX Mentorship](https://img.shields.io/badge/LFX%20Mentorship-Meshery%20%7C%20CNCF-00D3A9?style=for-the-badge&logo=linuxfoundation&logoColor=white)](https://mentorship.lfx.linuxfoundation.org/)
+[![Unikraft Contributor](https://img.shields.io/badge/Unikraft-2%20Merged%20PRs-7C3AED?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/unikraft/catalog-core/pulls?q=is%3Apr+author%3Aoldregime+is%3Amerged)
+[![stdlib-js Contributor](https://img.shields.io/badge/stdlib--js-3%20Merged%20PRs-0EA5E9?style=for-the-badge&logo=javascript&logoColor=white)](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aoldregime+is%3Amerged)
+[![Nora Contributor](https://img.shields.io/badge/Nora-10%20Merged%20PRs-10B981?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/solomon2773/nora/pulls?q=is%3Apr+author%3Aoldregime+is%3Amerged)
 [![GitHub CLI Contributor](https://img.shields.io/badge/GitHub%20CLI-Contributor-2088FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cli/cli/pull/14206)
 
 </div>
-
-<p align="center">
-  <sub>
-    Open Source Contributions (merged):
-    <a href="https://github.com/unikraft/catalog-core/pulls?q=is%3Apr+author%3Aoldregime+is%3Amerged">unikraft/catalog-core</a> (2) ·
-    <a href="https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aoldregime+is%3Amerged">stdlib-js/stdlib</a> (3) ·
-    <a href="https://github.com/solomon2773/nora/pulls?q=is%3Apr+author%3Aoldregime+is%3Amerged">solomon2773/nora</a> (10)
-  </sub>
-</p>
